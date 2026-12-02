@@ -1,3 +1,4 @@
+import os
 from datetime import date, time
 from typing import Optional
 
@@ -18,10 +19,14 @@ app = FastAPI(
     version="1.0.0"
 )
 
+# Deployed frontend address(es), comma-separated, set as FRONTEND_URL on the host.
+extra_origins = [o.strip().rstrip("/") for o in os.getenv("FRONTEND_URL", "").split(",") if o.strip()]
+
 # Allow the frontend to communicate with the backend.
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
+        *extra_origins,
         "http://localhost:3000",
         "http://127.0.0.1:3000",
         "http://localhost:5173",
