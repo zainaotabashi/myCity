@@ -1,11 +1,12 @@
 import os
-from pathlib import Path
 
 import mysql.connector
 from dotenv import load_dotenv
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
-load_dotenv(PROJECT_ROOT / "backend" / ".env")
+# Local development reads backend/.env. On a host, the real environment
+# variables are used instead (load_dotenv does not override them).
+load_dotenv(os.path.join(os.path.dirname(__file__), ".env"))
+load_dotenv()
 
 
 def get_db_connection():
