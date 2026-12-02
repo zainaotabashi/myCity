@@ -1,0 +1,1445 @@
+{
+  "generated_at": "2026-12-01T20:23:17.485063-05:00",
+  "search_area": "Charlotte, North Carolina metro area",
+  "search_count": 15,
+  "candidate_count": 74,
+  "recently_opened_candidates": 26,
+  "coming_soon_candidates": 15,
+  "needs_review": 33,
+  "failed_searches": [],
+  "candidates": [
+    {
+      "name": "New in Charlotte",
+      "status_candidate": "recently_opened_candidate",
+      "date_hint": "2026",
+      "description": "This month has brought exciting growth and expansion across many existing culinary groups. Get the scoop below!",
+      "source_url": "https://www.charlottesgotalot.com/blog/things-to-do/just-opened-in-charlotte-may-2026",
+      "source_domain": "www.charlottesgotalot.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "New in Charlotte | New Restaurants in Charlotte, NC",
+        "page_description": "This month has brought exciting growth and expansion across many existing culinary groups. Get the scoop below!",
+        "meta_description": "This month has brought exciting growth and expansion across many existing culinary groups. Get the scoop below!"
+      },
+      "discovered_by": [
+        "recently_opened_restaurants",
+        "new_coffee_shops",
+        "charlottes_got_a_lot"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "New restaurants and businesses that opened in Charlotte in 2026",
+      "status_candidate": "recently_opened_candidate",
+      "date_hint": "2026",
+      "description": "83 new businesses that opened in Charlotte in 2026 ... see more of our stories on Google. Add Axios on Google. zamindar's now open in south end.",
+      "source_url": "https://www.axios.com/local/charlotte/2026/03/20/charlotte-new-business-openings-2026",
+      "source_domain": "www.axios.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {},
+      "discovered_by": [
+        "recently_opened_restaurants",
+        "new_coffee_shops",
+        "axios_openings"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "TOP 10 BEST New Restaurants in Charlotte, NC",
+      "status_candidate": "recently_opened_candidate",
+      "date_hint": "2026",
+      "description": "Top 10 Best New Restaurants in Charlotte, NC - Last Updated November 2026 ... just opened, the team is already doing a great job. Good food, a fun ...",
+      "source_url": "https://m.yelp.com/search",
+      "source_domain": "m.yelp.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {},
+      "discovered_by": [
+        "recently_opened_restaurants",
+        "coming_soon_project"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Just Opened in Charlotte",
+      "status_candidate": "recently_opened_candidate",
+      "date_hint": null,
+      "description": "In this ongoing series, we’ll be highlighting the growth of the Queen City with recently opened eateries, watering holes and other hot spots to explore.",
+      "source_url": "https://www.charlottesgotalot.com/just-opened-in-charlotte",
+      "source_domain": "www.charlottesgotalot.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "Just Opened in Charlotte | New Things in Charlotte | Restaurants in Charlotte",
+        "page_description": "In this ongoing series, we’ll be highlighting the growth of the Queen City with recently opened eateries, watering holes and other hot spots to explore.",
+        "meta_description": "In this ongoing series, we’ll be highlighting the growth of the Queen City with recently opened eateries, watering holes and other hot spots to explore."
+      },
+      "discovered_by": [
+        "recently_opened_restaurants"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "New restaurants, neighborhood favorites and plenty of new places to ...",
+      "status_candidate": "recently_opened_candidate",
+      "date_hint": "2026",
+      "description": "New restaurants, neighborhood favorites and plenty of new places to explore!\n\nCharlotte’s latest openings bring fresh flavors, new experiences and a few highly anticipated arrivals to the Queen City...",
+      "source_url": "https://www.facebook.com/charlottesgotalot/posts/new-restaurants-neighborhood-favorites-and-plenty-of-new-places-to-explorecharlo/1585403133633601",
+      "source_domain": "www.facebook.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "Charlotte's got a lot",
+        "page_description": "New restaurants, neighborhood favorites and plenty of new places to explore!\n\nCharlotte’s latest openings bring fresh flavors, new experiences and a few highly anticipated arrivals to the Queen City...",
+        "meta_description": "New restaurants, neighborhood favorites and plenty of new places to explore!\n\nCharlotte’s latest openings bring fresh flavors, new experiences and a few..."
+      },
+      "discovered_by": [
+        "recently_opened_restaurants"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "New Restaurants That Just Opened in South Charlotte NC in 2026",
+      "status_candidate": "recently_opened_candidate",
+      "date_hint": "2026",
+      "description": "Charlotte's food scene doesn't slow down and South Charlotte is no exception. Here's what's new and worth your time in 2026.",
+      "source_url": "https://the-ledford-group.com/post/new-restaurants-that-just-opened-in-south-charlotte-nc-in-2026",
+      "source_domain": "the-ledford-group.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "New Restaurants That Just Opened in South Charlotte NC in...",
+        "page_description": "Charlotte's food scene doesn't slow down and South Charlotte is no exception. Here's what's new and worth your time in 2026.",
+        "meta_description": "Charlotte's food scene doesn't slow down and South Charlotte is no exception. Here's what's new and worth your time in 2026."
+      },
+      "discovered_by": [
+        "recently_opened_restaurants"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Tracey De Simon â Coldwell Banker Realty",
+      "status_candidate": "needs_review",
+      "date_hint": "Fall 2026",
+      "description": "New restaurants opening in Charlotte NC this fall: Guard and Grace in South End, FARE at Queensbridge Collective, Bittersweet on Montford, and more.",
+      "source_url": "https://traceyknowscharlotte.com/blog/new-restaurants-charlotte-fall-2026",
+      "source_domain": "traceyknowscharlotte.com",
+      "location": "3440 Toringdon Way #110, Charlotte, NC, 28277",
+      "category": null,
+      "page_metadata": {
+        "page_title": "New Restaurants in Charlotte: Fall 2026 Openings & Dining Guide",
+        "page_description": "New restaurants opening in Charlotte NC this fall: Guard and Grace in South End, FARE at Queensbridge Collective, Bittersweet on Montford, and more.",
+        "meta_description": "New restaurants opening in Charlotte NC this fall: Guard and Grace in South End, FARE at Queensbridge Collective, Bittersweet on Montford, and more.",
+        "published_at": "2026-09-28",
+        "business_name_hint": "Tracey De Simon â Coldwell Banker Realty",
+        "address_hint": "3440 Toringdon Way #110, Charlotte, NC, 28277"
+      },
+      "discovered_by": [
+        "recently_opened_restaurants"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "4 new restaurants are joining Charlotte's food scene. Latest updates READ MORE: bit.ly/3OGQrZo",
+      "status_candidate": "coming_soon_candidate",
+      "date_hint": null,
+      "description": "4 new restaurants are joining Charlotte’s food scene. Latest updates\nREAD MORE: bit.ly/3OGQrZo",
+      "source_url": "https://www.facebook.com/thecharlotteobserver/posts/4-new-restaurants-are-joining-charlottes-food-scene-latest-updatesread-more-bitl/1417442533755045",
+      "source_domain": "www.facebook.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "The Charlotte Observer",
+        "page_description": "4 new restaurants are joining Charlotte’s food scene. Latest updates\nREAD MORE: bit.ly/3OGQrZo",
+        "meta_description": "4 new restaurants are joining Charlotte’s food scene. Latest updates\nREAD MORE: bit.ly/3OGQrZo"
+      },
+      "discovered_by": [
+        "coming_soon_restaurants"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Places to try: Charlotte's biggest restaurant openings 2026 ...",
+      "status_candidate": "needs_review",
+      "date_hint": "2026",
+      "description": "Throughout the year, we’ve seen new bars and restaurants bringing tastes from around the world in both casual and upscale establishments. Brunch, cocktails, pasta and sushi are all new or on the...",
+      "source_url": "https://www.charlotteobserver.com/charlottefive/c5-food-drink/article313985734.html",
+      "source_domain": "www.charlotteobserver.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {},
+      "discovered_by": [
+        "new_coffee_shops"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "New and coming-soon restaurants in Charlotte",
+      "status_candidate": "needs_review",
+      "date_hint": "2026",
+      "description": "The Queen City's food scene is growing, and we've got an extensive list of new spots worth sampling.",
+      "source_url": "https://6amcity.com/web/nc/charlotte/food-and-drink/restaurant-roundup-charlotte-new-and-coming-soon-restaurants-2026",
+      "source_domain": "6amcity.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "New and coming-soon restaurants in Charlotte",
+        "page_description": "The Queen City's food scene is growing, and we've got an extensive list of new spots worth sampling.",
+        "meta_description": "The Queen City's food scene is growing, and we've got an extensive list of new spots worth sampling.",
+        "published_at": "2026-11-05T20:13:57.558888+00:00"
+      },
+      "discovered_by": [
+        "new_coffee_shops"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "TOP 10 BEST New Coffee Shop in Charlotte, NC",
+      "status_candidate": "needs_review",
+      "date_hint": "2026",
+      "description": "Top 10 Best New Coffee Shop in Charlotte, NC - Last Updated September 2026 - Yelp - Higher Grounds by Manolo's, Wildroots Coffee, Dyad Coffee, Haraz Coffee House, Vicente, Everyday Market, Thousand Hills Coffee, Port Coffee, Mother of Dragons, Backyard Brew",
+      "source_url": "https://www.yelp.com/search",
+      "source_domain": "www.yelp.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {},
+      "discovered_by": [
+        "new_coffee_shops",
+        "new_entertainment",
+        "coming_soon_project"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Tracey De Simon â Coldwell Banker Realty",
+      "status_candidate": "coming_soon_candidate",
+      "date_hint": "2026",
+      "description": "New restaurants opening in Charlotte NC: Ardente Kitchen in Dilworth, a Yemeni cafe in NoDa, Mi CariÃ±o in South End, 7 Brew Coffee, and more, updated for August 2026.",
+      "source_url": "https://traceyknowscharlotte.com/blog/new-restaurants-charlotte-august-2026",
+      "source_domain": "traceyknowscharlotte.com",
+      "location": "3440 Toringdon Way #110, Charlotte, NC, 28277",
+      "category": null,
+      "page_metadata": {
+        "page_title": "New Restaurants in Charlotte: August 2026 Openings & Dining Guide",
+        "page_description": "New restaurants opening in Charlotte NC: Ardente Kitchen in Dilworth, a Yemeni cafe in NoDa, Mi CariÃ±o in South End, 7 Brew Coffee, and more, updated for August 2026.",
+        "meta_description": "New restaurants opening in Charlotte NC: Ardente Kitchen in Dilworth, a Yemeni cafe in NoDa, Mi CariÃ±o in South End, 7 Brew Coffee, and more, updated for August 2026.",
+        "published_at": "2026-08-14",
+        "business_name_hint": "Tracey De Simon â Coldwell Banker Realty",
+        "address_hint": "3440 Toringdon Way #110, Charlotte, NC, 28277"
+      },
+      "discovered_by": [
+        "new_coffee_shops"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Pertinacious Coffee Sets January 2027 Opening for First Standalone Charlotte Café",
+      "status_candidate": "needs_review",
+      "date_hint": "2027",
+      "description": "Founder Emma Layman is expanding the locally developed specialty coffee brand with a permanent Montford location and an expanded food menu",
+      "source_url": "https://whatnow.com/charlotte/restaurants/pertinacious-coffee-sets-january-2027-opening-for-first-standalone-charlotte-cafe",
+      "source_domain": "whatnow.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "Pertinacious Coffee Sets January 2027 Opening for First Standalone Charlotte Café",
+        "page_description": "Founder Emma Layman is expanding the locally developed specialty coffee brand with a permanent Montford location and an expanded food menu",
+        "meta_description": "Founder Emma Layman is expanding the locally developed specialty coffee brand with a permanent Montford location and an expanded food menu",
+        "published_at": "2026-11-13T02:38:24-05:00"
+      },
+      "discovered_by": [
+        "coming_coffee_shops",
+        "whatnow_openings"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "New coffee shop openings in North Carolina: September 2026",
+      "status_candidate": "needs_review",
+      "date_hint": "2026",
+      "description": "See where new coffee shops are opening across North Carolina, how activity is changing month to month, and which operators to reach before their buying decisions are made.",
+      "source_url": "https://www.datalane.com/new-openings/new-coffee-shop-openings-in-north-carolina-september-2026",
+      "source_domain": "www.datalane.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "meta_description": "See where new coffee shops are opening across North Carolina, how activity is changing month to month, and which operators to reach before their buying decisions are made."
+      },
+      "discovered_by": [
+        "coming_coffee_shops"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Maman French Cafe Opens in Charlotte with Three CLT Locations",
+      "status_candidate": "needs_review",
+      "date_hint": "2026",
+      "description": "🥐 Meet your new French café obsession! ✨ \n\n☕️ maman has officially made its way to the Queen City with THREE locations that opened this summer, bringing its signature Parisian charm, beautiful...",
+      "source_url": "https://www.facebook.com/100089760245415/posts/-meet-your-new-french-caf%C3%A9-obsession-%EF%B8%8F-maman-has-officially-made-its-way-to-the-/1155375774131087",
+      "source_domain": "www.facebook.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "29K views · 874 reactions | 🥐 Meet your new French café obsession! ✨ \n\n☕️ maman has officially made its way to the Queen City with THREE locations that opened this summer, bringing its signature Parisian charm, beautiful interiors, and cozy café vibes to Charlotte!\n\n🥖 They have Charlotte exclusives like the Peaches & Cream Danish and the Mac & Cheese Croissant, and we loved the Pumpkin Pie Croissant Cube, Blueberry Pancakes, Breakfast Wrap and French Dip Sandwich!\n\n🍪 Of course, you can still enjoy Maman favorites like their famous Nutty Chocolate Chip Cookie and specialty coffee drinks! Check out one of their three new locations in CLT!\n\n📍 South End – Atherton Mill \n📍 Plaza Midwood \n📍 Eastover/Myers Park area\n\n☕️ Save this as a reminder and share it who you want to go with! Follow Raleigh Eating & Outings for more new spots in North Carolina! \n\n#CharlotteNC #charlotte #NC #maman #northcarolina | raleating",
+        "page_description": "🥐 Meet your new French café obsession! ✨ \n\n☕️ maman has officially made its way to the Queen City with THREE locations that opened this summer, bringing its signature Parisian charm, beautiful...",
+        "meta_description": "🥐 Meet your new French café obsession! ✨ \n\n☕️ maman has officially made its way to the Queen City with THREE locations that opened this summer, bringing..."
+      },
+      "discovered_by": [
+        "coming_coffee_shops"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Just Opened in Charlotte – October 2026",
+      "status_candidate": "recently_opened_candidate",
+      "date_hint": "2026",
+      "description": "It’s been a busy month — especially in the northern regions of Charlotte! Grab a pal and head out to visit one of these newly opened businesses.",
+      "source_url": "https://www.charlottesgotalot.com/blog/things-to-do/just-opened-in-charlotte-october-2026",
+      "source_domain": "www.charlottesgotalot.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "Just Opened in Charlotte – October 2026",
+        "page_description": "It’s been a busy month — especially in the northern regions of Charlotte! Grab a pal and head out to visit one of these newly opened businesses.",
+        "meta_description": "It’s been a busy month — especially in the northern regions of Charlotte! Grab a pal and head out to visit one of these newly opened businesses."
+      },
+      "discovered_by": [
+        "coming_coffee_shops"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "New Restaurants in Charlotte (Updated November 2026)",
+      "status_candidate": "needs_review",
+      "date_hint": "2026",
+      "description": "New restaurants, cafes and bars that opened around Charlotte from September to November 2026, plus what is opening soon, by area.",
+      "source_url": "https://thelocaldistrict.com/charlotte/local-answers/new-restaurants-charlotte",
+      "source_domain": "thelocaldistrict.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {},
+      "discovered_by": [
+        "coming_coffee_shops"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "10 Cozy Charlotte Coffee Shops for Fall (2026)",
+      "status_candidate": "needs_review",
+      "date_hint": "2026",
+      "description": "Ten local Charlotte coffee shops for cozy fall mornings, by neighborhood: NoDa, Plaza Midwood, South End, Uptown, Camp North End and more.",
+      "source_url": "https://discovercharlotte.blog/blog/charlotte-coffee-shops-worth-lingering-in-this-fall",
+      "source_domain": "discovercharlotte.blog",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {},
+      "discovered_by": [
+        "coming_coffee_shops"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "COMING SOON! 👀 Charlotte has so many exciting openings on the way! I love a new spot ...",
+      "status_candidate": "coming_soon_candidate",
+      "date_hint": "November 17, 2026",
+      "description": "1,378 likes, 42 comments - charlotteliving on November 17, 2026: \"COMING SOON! 👀 \n\nCharlotte has so many exciting openings on the way! I love a new spot and this lineup has some seriouslyyy good ones. From coffee shops and Italian restaurants to a piano bar, cocktail lounges, steakhouses, and more! Which ones are you most excited for?!\n\n❣️ Follow @charlotteliving for more Charlotte openings, sneak peeks, and happenings!\n\nTHE SCOOP👇🏼\n🍵 La La Land: Viral coffee and matcha spot making its Charlotte debut in South End @lalaland \n🍝 Lady Funari: Italian inspired pasta bar and café coming to the Rail Trail from the team behind VINYL and Mi Cariño @ladyfunari \n☕️ Roots Cafe: One of my Charlotte favs will open a second location in Madison Park @rootscafe_madisonpark \n🍸 Bitters Sweet: New restaurant concept taking over the former Good Food on Montford space\n🥩 Little Alley Steak: Upscale steakhouse coming to Uptown @littlealleysteakatl \n🥗 Radish: fast casual spot bringing fresh salads, bowls and ",
+      "source_url": "https://www.instagram.com/p/Df2DrpLkT3K",
+      "source_domain": "www.instagram.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "Charlotte Living | Charlotte, NC on Instagram: \"COMING SOON! 👀 \n\nCharlotte has so many exciting openings on the way! I love a new spot and this lineup has some seriouslyyy good ones. From coffee shops and Italian restaurants to a piano bar, cocktail lounges, steakhouses, and more! Which ones are you most excited for?!\n\n❣️ Follow @charlotteliving for more Charlotte openings, sneak peeks, and happenings!\n\nTHE SCOOP👇🏼\n🍵 La La Land: Viral coffee and matcha spot making its Charlotte debut in South End @lalaland \n🍝 Lady Funari: Italian inspired pasta bar and café coming to the Rail Trail from the team behind VINYL and Mi Cariño @ladyfunari \n☕️ Roots Cafe: One of my Charlotte favs will open a second location in Madison Park @rootscafe_madisonpark \n🍸 Bitters Sweet: New restaurant concept taking over the former Good Food on Montford space\n🥩 Little Alley Steak: Upscale steakhouse coming to Uptown @littlealleysteakatl \n🥗 Radish: fast casual spot bringing fresh salads, bowls and froyo to Selwyn Av",
+        "page_description": "1,378 likes, 42 comments - charlotteliving on November 17, 2026: \"COMING SOON! 👀 \n\nCharlotte has so many exciting openings on the way! I love a new spot and this lineup has some seriouslyyy good ones. From coffee shops and Italian restaurants to a piano bar, cocktail lounges, steakhouses, and more! Which ones are you most excited for?!\n\n❣️ Follow @charlotteliving for more Charlotte openings, sneak peeks, and happenings!\n\nTHE SCOOP👇🏼\n🍵 La La Land: Viral coffee and matcha spot making its Charlotte debut in South End @lalaland \n🍝 Lady Funari: Italian inspired pasta bar and café coming to the Rail Trail from the team behind VINYL and Mi Cariño @ladyfunari \n☕️ Roots Cafe: One of my Charlotte favs will open a second location in Madison Park @rootscafe_madisonpark \n🍸 Bitters Sweet: New restaurant concept taking over the former Good Food on Montford space\n🥩 Little Alley Steak: Upscale steakhouse coming to Uptown @littlealleysteakatl \n🥗 Radish: fast casual spot bringing fresh salads, bowls and ",
+        "meta_description": "1,378 likes, 42 comments - charlotteliving on November 17, 2026: \"COMING SOON! 👀 \n\nCharlotte has so many exciting openings on the way! I love a new spot and this lineup has some seriouslyyy good ones. From coffee shops and Italian restaurants to a piano bar, cocktail lounges, steakhouses, and more! Which ones are you most excited for?!\n\n❣️ Follow @charlotteliving for more Charlotte openings, sneak peeks, and happenings!\n\nTHE SCOOP👇🏼\n🍵 La La Land: Viral coffee and matcha spot making its Charlotte debut in South End @lalaland \n🍝 Lady Funari: Italian inspired pasta bar and café coming to the Rail Trail from the team behind VINYL and Mi Cariño @ladyfunari \n☕️ Roots Cafe: One of my Charlotte favs will open a second location in Madison Park @rootscafe_madisonpark \n🍸 Bitters Sweet: New restaurant concept taking over the former Good Food on Montford space\n🥩 Little Alley Steak: Upscale steakhouse coming to Uptown @littlealleysteakatl \n🥗 Radish: fast casual spot bringing fresh salads, bowls and "
+      },
+      "discovered_by": [
+        "coming_coffee_shops"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Asheville boutique expands to Eastover as owner targets gap in Charlotte retail market",
+      "status_candidate": "recently_opened_candidate",
+      "date_hint": null,
+      "description": "Asheville boutique Frock opened a store in Charlotte's Eastover neighborhood, offering a curated selection of women's apparel priced mostly ...",
+      "source_url": "https://www.bizjournals.com/charlotte/news/2026/11/24/frock-boutique-clothing-store.html",
+      "source_domain": "www.bizjournals.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {},
+      "discovered_by": [
+        "new_retail"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "🚨 Big news for Charlotte shoppers. Two legendary luxury retailers are opening their first Carolina l",
+      "status_candidate": "needs_review",
+      "date_hint": null,
+      "description": "🚨 Big news for Charlotte shoppers.\n\nTwo legendary luxury retailers are opening their first Carolina locations in SouthPark, marking another major win for Charlotte's booming high-end retail...",
+      "source_url": "https://www.facebook.com/clt.stories/posts/-big-news-for-charlotte-shopperstwo-legendary-luxury-retailers-are-opening-their/1451787330318405",
+      "source_domain": "www.facebook.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "Charlotte NC",
+        "page_description": "🚨 Big news for Charlotte shoppers.\n\nTwo legendary luxury retailers are opening their first Carolina locations in SouthPark, marking another major win for Charlotte's booming high-end retail...",
+        "meta_description": "🚨 Big news for Charlotte shoppers.\n\nTwo legendary luxury retailers are opening their first Carolina locations in SouthPark, marking another major win for..."
+      },
+      "discovered_by": [
+        "new_retail",
+        "coming_retail"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "AMIRI Prepares SouthPark Boutique for First North Carolina Store",
+      "status_candidate": "needs_review",
+      "date_hint": "2026",
+      "description": "The luxury fashion label is adding a roughly 3,000-square-foot storefront to Charlotte’s high-end retail mix",
+      "source_url": "https://whatnow.com/charlotte/retail/amiri-prepares-southpark-boutique-for-first-north-carolina-store",
+      "source_domain": "whatnow.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "AMIRI Prepares SouthPark Boutique for First North Carolina Store",
+        "page_description": "The luxury fashion label is adding a roughly 3,000-square-foot storefront to Charlotte’s high-end retail mix",
+        "meta_description": "The luxury fashion label is adding a roughly 3,000-square-foot storefront to Charlotte’s high-end retail mix",
+        "published_at": "2026-11-19T12:46:50-05:00"
+      },
+      "discovered_by": [
+        "new_retail"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "K|LA Boutique Opens at 11am for Retail Therapy in Charlotte",
+      "status_candidate": "recently_opened_candidate",
+      "date_hint": null,
+      "description": "Catch us at 11am sharp for your daily dose of retail therapy.🩷",
+      "source_url": "https://www.facebook.com/SHOPKLABOUTIQUE/videos/catch-us-at-11am-sharp-for-your-daily-dose-of-retail-therapy/1129707403134462",
+      "source_domain": "www.facebook.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "12K views · 6 comments | Catch us at 11am sharp for your daily dose of retail therapy.🩷 | K-LA Boutique",
+        "page_description": "Catch us at 11am sharp for your daily dose of retail therapy.🩷",
+        "meta_description": "Catch us at 11am sharp for your daily dose of retail therapy.🩷"
+      },
+      "discovered_by": [
+        "new_retail"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Charlotte's Best Women's Clothing Store 2026",
+      "status_candidate": "recently_opened_candidate",
+      "date_hint": "2026",
+      "description": "Uniquities celebrates winning Gold for Best Women's Clothing Store in Charlotte's Best 2026. Thank you to our South End community for your support!",
+      "source_url": "https://www.uniquities.com/blogs/uniquities/2026-gold-best-womens-clothing-store",
+      "source_domain": "www.uniquities.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "2026: Gold Best Women's Clothing Store",
+        "page_description": "Uniquities celebrates winning Gold for Best Women's Clothing Store in Charlotte's Best 2026. Thank you to our South End community for your support!",
+        "meta_description": "Uniquities celebrates winning Gold for Best Women's Clothing Store in Charlotte's Best 2026. Thank you to our South End community for your support!",
+        "published_at": "2026-10-30T10:46:10Z",
+        "article_excerpt": "Charlotte, This One's for You! Uniquities Wins Gold for Best Women's Clothing Store in Charlotte's Best 2026 We're feeling especially grateful for our Charlotte community! Uniquities has been named the 2026 Gold Winner for Best Women's Clothing Store in Charlotte's Best, and we couldn't be more honored. To everyone who took the time to vote for us, shop with us, share our name with a friend, or simply stop by to say hello—thank you from the bottom of our hearts. This recognition means so much because it comes from the community we're lucky enough to be part of. A Little History, A Lot of Heart Our story began in 1992, when founder Julie Jennings opened the first Uniquities boutique on West Franklin Street in Chapel Hill, North Carolina. What started as one women's clothing store has grown into five boutiques across North Carolina, all built around the same belief: great style is personal, and shopping should feel that way, too. In November 2019, we opened our Charlotte boutique at Atherton Mill in the heart of South End. We were excited to bring our thoughtfully curated designer collections, premium denim, and personal styling experience to the Queen City. What we didn't yet know was just how special the community we'd find here would become. More Than a Boutique Over the years, we've had the pleasure of getting to know so many wonderful Charlotte women. We've helped you find the perfect pair of jeans, get dressed for weddings and celebrations, pack for unforgettable trips, a"
+      },
+      "discovered_by": [
+        "new_retail"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "SouthPark Mall in Charlotte reveals plans for 5 new stores",
+      "status_candidate": "needs_review",
+      "date_hint": "2026",
+      "description": "The retail lineup expansion is expected to be completed by the end of 2026.",
+      "source_url": "https://www.wbtv.com/2026/02/26/southpark-mall-charlotte-reveals-plans-5-new-stores",
+      "source_domain": "www.wbtv.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "SouthPark Mall in Charlotte reveals plans for 5 new stores",
+        "page_description": "The retail lineup expansion is expected to be completed by the end of 2026.",
+        "meta_description": "The retail lineup expansion is expected to be completed by the end of 2026.",
+        "published_at": "2026-02-26T15:32:12.095Z"
+      },
+      "discovered_by": [
+        "new_retail"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Charlotte Retail Development News",
+      "status_candidate": "coming_soon_candidate",
+      "date_hint": "2026",
+      "description": "H Mart Nov 30, 2026, Asheville boutique expands to Eastover. Charlotte retail market Mood House Nov 18, 2026, expansion planned for 2027. Global fashion brand ...",
+      "source_url": "https://www.bizjournals.com/charlotte/news/commercial-real-estate/retail-development",
+      "source_domain": "www.bizjournals.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {},
+      "discovered_by": [
+        "coming_retail"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "CAPITOL",
+      "status_candidate": "coming_soon_candidate",
+      "date_hint": null,
+      "description": "Founded in 1998 by Laura Vinroot Poole, Capitol is a luxury clothing boutique in Charlotte, North Carolina that features designs from Valentino, Giambattista Valli, Celine, Saint Laurent, Gabriela Hearst, and Carolina Herrera, along with high-end jewelry and accessories by Marie-Helene de Taillac and Irene Neuwirth.",
+      "source_url": "https://shop-capitol.com",
+      "source_domain": "shop-capitol.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "CAPITOL | A luxury clothing boutique in Charlotte, North Carolina",
+        "page_description": "Founded in 1998 by Laura Vinroot Poole, Capitol is a luxury clothing boutique in Charlotte, North Carolina that features designs from Valentino, Giambattista Valli, Celine, Saint Laurent, Gabriela Hearst, and Carolina Herrera, along with high-end jewelry and accessories by Marie-Helene de Taillac and Irene Neuwirth.",
+        "meta_description": "Founded in 1998 by Laura Vinroot Poole, Capitol is a luxury clothing boutique in Charlotte, North Carolina that features designs from Valentino, Giambattista Valli, Celine, Saint Laurent, Gabriela Hearst, and Carolina Herrera, along with high-end jewelry and accessories by Marie-Helene de Taillac and Irene Neuwirth."
+      },
+      "discovered_by": [
+        "coming_retail"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Bowling & Fun in Charlotte, NC",
+      "status_candidate": "needs_review",
+      "date_hint": null,
+      "description": "Bowling, arcade games, laser tag & more are coming to Charlotte, NC. Follow PINSTACK for opening updates, special offers and more.",
+      "source_url": "https://pinstackbowl.com/locations/charlotte-north-carolina",
+      "source_domain": "pinstackbowl.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "Charlotte, North Carolina",
+        "page_description": "Bowling, arcade games, laser tag & more are coming to Charlotte, NC. Follow PINSTACK for opening updates, special offers and more.",
+        "meta_description": "Bowling, arcade games, laser tag & more are coming to Charlotte, NC. Follow PINSTACK for opening updates, special offers and more."
+      },
+      "discovered_by": [
+        "new_entertainment",
+        "coming_entertainment"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Pinstack opens in Charlotte with bowling and arcade",
+      "status_candidate": "needs_review",
+      "date_hint": "March 19, 2026",
+      "description": "The 58,000-square-foot entertainment hub in the University City area includes bowling, arcade games, a climbing wall, a restaurant and two bars. Its CEO sees room for two to three Charlotte...",
+      "source_url": "https://www.facebook.com/charlottebizjournal/posts/the-58000-square-foot-entertainment-hub-in-the-university-city-area-includes-bow/1881220376719264",
+      "source_domain": "www.facebook.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "Charlotte Business Journal",
+        "page_description": "The 58,000-square-foot entertainment hub in the University City area includes bowling, arcade games, a climbing wall, a restaurant and two bars. Its CEO sees room for two to three Charlotte...",
+        "meta_description": "The 58,000-square-foot entertainment hub in the University City area includes bowling, arcade games, a climbing wall, a restaurant and two bars. Its CEO..."
+      },
+      "discovered_by": [
+        "new_entertainment",
+        "coming_entertainment"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Charlotte Game Bars",
+      "status_candidate": "needs_review",
+      "date_hint": null,
+      "description": "Whether you want to play a round of pool, head outside for a patio game, or relive former triumphs at the arcade, you’re living in a gamer’s paradise. Game on.",
+      "source_url": "https://www.charlottesgotalot.com/blog/nightlife/ready-player-one-charlotte-game-bars",
+      "source_domain": "www.charlottesgotalot.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "Charlotte Game Bars | Things to Do in Charlotte, NC",
+        "page_description": "Whether you want to play a round of pool, head outside for a patio game, or relive former triumphs at the arcade, you’re living in a gamer’s paradise. Game on.",
+        "meta_description": "Whether you want to play a round of pool, head outside for a patio game, or relive former triumphs at the arcade, you’re living in a gamer’s paradise. Game on."
+      },
+      "discovered_by": [
+        "new_entertainment"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Bowling & Arcade Bar in Uptown Charlotte, NC",
+      "status_candidate": "needs_review",
+      "date_hint": "2026",
+      "description": "Lucky Strike Charlotte puts 18 bowling lanes, an arcade, sports bar & private event rooms right in the heart of Uptown Charlotte on E Trade St. Reserve your lane today.",
+      "source_url": "https://www.luckystrikeent.com/location/lucky-strike-charlotte",
+      "source_domain": "www.luckystrikeent.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "Bowling & Arcade Bar in Uptown Charlotte, NC | Lucky Strike Charlotte",
+        "page_description": "Lucky Strike Charlotte puts 18 bowling lanes, an arcade, sports bar & private event rooms right in the heart of Uptown Charlotte on E Trade St. Reserve your lane today.",
+        "meta_description": "Lucky Strike Charlotte puts 18 bowling lanes, an arcade, sports bar & private event rooms right in the heart of Uptown Charlotte on E Trade St. Reserve your lane today."
+      },
+      "discovered_by": [
+        "new_entertainment"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Immersive gaming venue Time Mission coming to Charlotte",
+      "status_candidate": "coming_soon_candidate",
+      "date_hint": "2027",
+      "description": "The Rhode Island-based entertainment venue will open its first North Carolina location in South End in 2027.",
+      "source_url": "https://www.axios.com/local/charlotte/2026/12/01/immersive-gaming-venue-time-mission-charlotte",
+      "source_domain": "www.axios.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {},
+      "discovered_by": [
+        "coming_entertainment"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Launch Entertainment targets Charlotte for first local venue by 2027",
+      "status_candidate": "needs_review",
+      "date_hint": "2027",
+      "description": "Launch Entertainment, an indoor family‑entertainment brand, is eyeing Charlotte for its first local venue by 2027.",
+      "source_url": "https://www.wsoctv.com/news/local/launch-entertainment-targets-charlotte-first-local-venue-by-2027/5UJTMUV4HVFTZAUTWELSAOCI54",
+      "source_domain": "www.wsoctv.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "Launch Entertainment targets Charlotte for first local venue by 2027",
+        "page_description": "Launch Entertainment, an indoor family‑entertainment brand, is eyeing Charlotte for its first local venue by 2027.",
+        "meta_description": "Launch Entertainment, an indoor family‑entertainment brand, is eyeing Charlotte for its first local venue by 2027.",
+        "published_at": "2026-03-27T20:33:19.885Z"
+      },
+      "discovered_by": [
+        "coming_entertainment"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Time Travel Gaming Venue Time Mission Is Teleporting Into Charlotte's South End",
+      "status_candidate": "coming_soon_candidate",
+      "date_hint": "spring 2027",
+      "description": "Twenty-five time-travel portal rooms are headed to Charlotte's South End. Time Mission opens in spring 2027.",
+      "source_url": "https://hoodline.com/2026/12/time-travel-gaming-venue-time-mission-is-teleporting-into-charlotte-s-south-end",
+      "source_domain": "hoodline.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "Time Travel Gaming Venue Time Mission Is Teleporting Into Charlotte's South End",
+        "page_description": "Twenty-five time-travel portal rooms are headed to Charlotte's South End. Time Mission opens in spring 2027.",
+        "meta_description": "Time Mission will open its first North Carolina location in Charlotte's South End in spring 2027, with 25 time-travel portal rooms.",
+        "published_at": "2026-12-01T16:10:37.000-05:00"
+      },
+      "discovered_by": [
+        "coming_entertainment"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Launch Entertainment aims to add first Charlotte venue in 2027",
+      "status_candidate": "coming_soon_candidate",
+      "date_hint": "2027",
+      "description": "Launch Entertainment plans to open three to five locations across Charlotte and its suburbs, with the first expected within 12 to 18 months.",
+      "source_url": "https://www.bizjournals.com/charlotte/news/2026/03/26/launch-entertainment-expansion-suburbs-growth.html",
+      "source_domain": "www.bizjournals.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {},
+      "discovered_by": [
+        "coming_entertainment"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Launch Entertainment targets Charlotte for first local venue by 2027",
+      "status_candidate": "needs_review",
+      "date_hint": "2027",
+      "description": "Launch Entertainment, an indoor family‑entertainment brand, is eyeing Charlotte for its first local venue by 2027.",
+      "source_url": "https://finance.yahoo.com/sectors/technology/articles/launch-entertainment-targets-charlotte-first-203319661.html",
+      "source_domain": "finance.yahoo.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "Launch Entertainment targets Charlotte for first local venue by 2027",
+        "page_description": "Launch Entertainment, an indoor family‑entertainment brand, is eyeing Charlotte for its first local venue by 2027.",
+        "meta_description": "Launch Entertainment, an indoor family‑entertainment brand, is eyeing Charlotte for its first local venue by 2027.",
+        "published_at": "2026-03-27T20:33:19+00:00"
+      },
+      "discovered_by": [
+        "coming_entertainment"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "OPENING SOON: Charlotte's fitness and wellness scene is growing fast",
+      "status_candidate": "needs_review",
+      "date_hint": "June 2, 2026",
+      "description": "4,398 likes, 195 comments - axioscharlotte on June 2, 2026: \"⏰ OPENING SOON: Charlotte’s fitness and wellness scene is growing fast — here are seven highly-anticipated studios we’re tracking.\n\n🏋️‍♂️ @anugym_ is expected to open in June in east Charlotte.\n\n✨ @drench_studios in South End will open to founding members in June and to the public in July.\n\n💪 @carbon_charlotte is slated open its massive Lower South End facility by late summer.\n\n🧘‍♂️ @theclubnc is opening a second studio in Lower South End later this summer.\n\n🔥 @junglestudiosclt is on track to complete its next door expansion in August.\n\n🥊 @madabolic will open its fourth Charlotte-area location in SouthPark in June.\n\n🎧 @hylofitness is expected to open this fall in the Belmont neighborhood.\n\n🔗 Click the link in bio for a full list of anticipated fitness and wellness concepts we’re following in Charlotte, plus a list of new studios that have opened in Charlotte since the start of the year.\n\n✍️: McKenzie Rankin\n\nEditor’s note: Th",
+      "source_url": "https://www.instagram.com/p/DZF1s8YFmmN",
+      "source_domain": "www.instagram.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "Axios Charlotte on Instagram: \"⏰ OPENING SOON: Charlotte’s fitness and wellness scene is growing fast — here are seven highly-anticipated studios we’re tracking.\n\n🏋️‍♂️ @anugym_ is expected to open in June in east Charlotte.\n\n✨ @drench_studios in South End will open to founding members in June and to the public in July.\n\n💪 @carbon_charlotte is slated open its massive Lower South End facility by late summer.\n\n🧘‍♂️ @theclubnc is opening a second studio in Lower South End later this summer.\n\n🔥 @junglestudiosclt is on track to complete its next door expansion in August.\n\n🥊 @madabolic will open its fourth Charlotte-area location in SouthPark in June.\n\n🎧 @hylofitness is expected to open this fall in the Belmont neighborhood.\n\n🔗 Click the link in bio for a full list of anticipated fitness and wellness concepts we’re following in Charlotte, plus a list of new studios that have opened in Charlotte since the start of the year.\n\n✍️: McKenzie Rankin\n\nEditor’s note: This caption has been updated to",
+        "page_description": "4,398 likes, 195 comments - axioscharlotte on June 2, 2026: \"⏰ OPENING SOON: Charlotte’s fitness and wellness scene is growing fast — here are seven highly-anticipated studios we’re tracking.\n\n🏋️‍♂️ @anugym_ is expected to open in June in east Charlotte.\n\n✨ @drench_studios in South End will open to founding members in June and to the public in July.\n\n💪 @carbon_charlotte is slated open its massive Lower South End facility by late summer.\n\n🧘‍♂️ @theclubnc is opening a second studio in Lower South End later this summer.\n\n🔥 @junglestudiosclt is on track to complete its next door expansion in August.\n\n🥊 @madabolic will open its fourth Charlotte-area location in SouthPark in June.\n\n🎧 @hylofitness is expected to open this fall in the Belmont neighborhood.\n\n🔗 Click the link in bio for a full list of anticipated fitness and wellness concepts we’re following in Charlotte, plus a list of new studios that have opened in Charlotte since the start of the year.\n\n✍️: McKenzie Rankin\n\nEditor’s note: Th",
+        "meta_description": "4,398 likes, 195 comments - axioscharlotte on June 2, 2026: \"⏰ OPENING SOON: Charlotte’s fitness and wellness scene is growing fast — here are seven highly-anticipated studios we’re tracking.\n\n🏋️‍♂️ @anugym_ is expected to open in June in east Charlotte.\n\n✨ @drench_studios in South End will open to founding members in June and to the public in July.\n\n💪 @carbon_charlotte is slated open its massive Lower South End facility by late summer.\n\n🧘‍♂️ @theclubnc is opening a second studio in Lower South End later this summer.\n\n🔥 @junglestudiosclt is on track to complete its next door expansion in August.\n\n🥊 @madabolic will open its fourth Charlotte-area location in SouthPark in June.\n\n🎧 @hylofitness is expected to open this fall in the Belmont neighborhood.\n\n🔗 Click the link in bio for a full list of anticipated fitness and wellness concepts we’re following in Charlotte, plus a list of new studios that have opened in Charlotte since the start of the year.\n\n✍️: McKenzie Rankin\n\nEditor’s note: Th"
+      },
+      "discovered_by": [
+        "new_fitness",
+        "coming_fitness"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "16 new fitness and wellness openings in Charlotte",
+      "status_candidate": "coming_soon_candidate",
+      "date_hint": "May 29, 2026",
+      "description": "May 29, 2026 - Health 16 new fitness and wellness openings in Charlotte … offering Lagree, sculpt and kettlebell classes — is expected to open ...",
+      "source_url": "https://www.axios.com/local/charlotte/2026/05/29/new-fitness-and-wellness-openings-charlotte-2026",
+      "source_domain": "www.axios.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {},
+      "discovered_by": [
+        "new_fitness",
+        "coming_fitness"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Elite Gym & Wellness Center",
+      "status_candidate": "needs_review",
+      "date_hint": null,
+      "description": "Visit Carbon Performance in Charlotte for world-class fitness and wellness services. Enjoy cutting-edge equipment, expert training, and a supportive community environment.",
+      "source_url": "https://carbonperformance.com/charlotte-nc",
+      "source_domain": "carbonperformance.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "Elite Gym & Wellness Center | Carbon Performance Charlotte",
+        "page_description": "Visit Carbon Performance in Charlotte for world-class fitness and wellness services. Enjoy cutting-edge equipment, expert training, and a supportive community environment.",
+        "meta_description": "Visit Carbon Performance in Charlotte for world-class fitness and wellness services. Enjoy cutting-edge equipment, expert training, and a supportive community environment."
+      },
+      "discovered_by": [
+        "new_fitness"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "HYLO Fitness Charlotte",
+      "status_candidate": "needs_review",
+      "date_hint": null,
+      "description": "HYLO Fitness Charlotte offers HY HIIT and LO heated Pilates, barre & yoga on Louise Ave in Belmont. Book your first class at our Charlotte, NC studio today.",
+      "source_url": "https://www.hylofitness.com/locations/charlotte",
+      "source_domain": "www.hylofitness.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "meta_description": "HYLO Fitness Charlotte offers HY HIIT and LO heated Pilates, barre & yoga on Louise Ave in Belmont. Book your first class at our Charlotte, NC studio today."
+      },
+      "discovered_by": [
+        "new_fitness",
+        "coming_fitness"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Best January gym deals in Charlotte for 2026 fitness seekers",
+      "status_candidate": "needs_review",
+      "date_hint": "2026",
+      "description": "Hot Yoga offers hot yoga, strength and pilates classes, weeks for $50 for new clients. Hotworx is a 24/7 heated infrared studio, where you can ...",
+      "source_url": "https://www.charlotteobserver.com/charlottefive/c5-wellness/article314182502.html",
+      "source_domain": "www.charlotteobserver.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {},
+      "discovered_by": [
+        "new_fitness"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Pilates & Pretty Vibes studio coming to Charlotte, NC in July 2026",
+      "status_candidate": "needs_review",
+      "date_hint": "November 7, 2026",
+      "description": "✨ Charlotte, we’re coming! ✨\nPilates & Pretty Vibes is expanding, and we’re excited to bring our beautiful community of wellness, movement, and sisterhood to Charlotte in July 2026! 💕🧘🏽‍♀️\n\nWe’re...",
+      "source_url": "https://www.facebook.com/groups/allaboutpilates/posts/1881918895831029",
+      "source_domain": "www.facebook.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "✨ Charlotte, we’re coming! ✨ | Facebook",
+        "page_description": "✨ Charlotte, we’re coming! ✨\nPilates & Pretty Vibes is expanding, and we’re excited to bring our beautiful community of wellness, movement, and sisterhood to Charlotte in July 2026! 💕🧘🏽‍♀️\n\nWe’re...",
+        "meta_description": "✨ Charlotte, we’re coming! ✨\nPilates & Pretty Vibes is expanding, and we’re excited to bring our beautiful community of wellness, movement, and..."
+      },
+      "discovered_by": [
+        "coming_fitness"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "New Fitness Studio in Charlotte",
+      "status_candidate": "recently_opened_candidate",
+      "date_hint": null,
+      "description": "HYLO Fitness is now open on Louise Ave in Charlotte — HY HIIT training and LO heated Pilates, barre & yoga under one roof. One Membership. Two Studios.",
+      "source_url": "https://www.hylofitness.com/blog/new-fitness-studio-charlotte",
+      "source_domain": "www.hylofitness.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "meta_description": "HYLO Fitness is now open on Louise Ave in Charlotte — HY HIIT training and LO heated Pilates, barre & yoga under one roof. One Membership. Two Studios."
+      },
+      "discovered_by": [
+        "coming_fitness"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Charlotte, NC's Boutique Fitness Scene: A 2026 Guide Across Categories",
+      "status_candidate": "needs_review",
+      "date_hint": "2026",
+      "description": "A cross-category look at Charlotte, NC's boutique fitness scene in 2026: pilates, yoga, barre, strength, more. Curated picks + market trends.",
+      "source_url": "https://vibefam.com/boutique-fitness-guide-charlotte-nc",
+      "source_domain": "vibefam.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "Charlotte, NC's Boutique Fitness Scene: A 2026 Guide Across Categories",
+        "page_description": "A cross-category look at Charlotte, NC's boutique fitness scene in 2026: pilates, yoga, barre, strength, more. Curated picks + market trends.",
+        "meta_description": "A cross-category look at Charlotte, NC's boutique fitness scene in 2026: pilates, yoga, barre, strength, more. Curated picks + market trends.",
+        "published_at": "2026-04-28T07:53:00.773Z"
+      },
+      "discovered_by": [
+        "coming_fitness"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Pilates Addiction South End",
+      "status_candidate": "coming_soon_candidate",
+      "date_hint": null,
+      "description": "Pilates Addiction is opening soon in South End - Charlotte, NC. Join the VIP list for founding memberships and high-intensity, low-impact AURUM® Reformer Pilates.",
+      "source_url": "https://pilatesaddiction.com/location/south-end",
+      "source_domain": "pilatesaddiction.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "Pilates Addiction South End - Charlotte, NC | Opening Soon",
+        "page_description": "Pilates Addiction is opening soon in South End - Charlotte, NC. Join the VIP list for founding memberships and high-intensity, low-impact AURUM® Reformer Pilates.",
+        "meta_description": "Pilates Addiction is opening soon in South End - Charlotte, NC. Join the VIP list for founding memberships and high-intensity, low-impact AURUM® Reformer Pilates."
+      },
+      "discovered_by": [
+        "coming_fitness"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Food and Drink",
+      "status_candidate": "recently_opened_candidate",
+      "date_hint": "2026",
+      "description": "14 most anticipated restaurants and bars in Charlotte. Bora Bora Smoothie Cafe now open in Plaza Midwood … 2026 Vietnamese restaurant 1368 Sweet Corner Cafe ...",
+      "source_url": "https://www.axios.com/local/charlotte/food-and-drink",
+      "source_domain": "www.axios.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {},
+      "discovered_by": [
+        "axios_openings"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "30 best restaurants in Charlotte, right now",
+      "status_candidate": "needs_review",
+      "date_hint": "2026",
+      "description": "We ranked the best restaurants in Charlotte this year. Aug 21, 2026 - Food and Drink 30 best restaurants in Charlotte, Our annual list ...",
+      "source_url": "https://www.axios.com/local/charlotte/2026/08/21/best-restaurants-charlotte-2026",
+      "source_domain": "www.axios.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {},
+      "discovered_by": [
+        "axios_openings"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "15 most highly anticipated restaurants and bars opening soon in Charlotte",
+      "status_candidate": "coming_soon_candidate",
+      "date_hint": "fall 2026",
+      "description": "from tapas to Italian cuisine. FARE opens in Charlotte fall 2026 FARE will open this November. 15 highly anticipated restaurants and bars ...",
+      "source_url": "https://www.axios.com/local/charlotte/2024/01/04/list-of-restaurants-and-bars-opening-soon-in-charlotte-2024",
+      "source_domain": "www.axios.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {},
+      "discovered_by": [
+        "axios_openings"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Charlotte and Triangle restaurants win 2026 Michelin honors",
+      "status_candidate": "needs_review",
+      "date_hint": "2026",
+      "description": "Charlotte and Raleigh-area restaurants earned four new Bib Gourmands Wednesday night, while Charlotte's Counter- retained its Michelin Star as ...",
+      "source_url": "https://www.axios.com/local/charlotte/2026/10/22/north-carolina-michelin-stars-bib-gourmand-restaurants",
+      "source_domain": "www.axios.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {},
+      "discovered_by": [
+        "axios_openings"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "123 restaurants and businesses in Charlotte that have opened in 2025",
+      "status_candidate": "recently_opened_candidate",
+      "date_hint": "2025",
+      "description": "Mother's Comfort Food & Cocktails is now open in Park Road Shopping Center. From restaurants to retail shops, here are 123 new businesses that ...",
+      "source_url": "https://www.axios.com/local/charlotte/2025/03/03/new-restaurants-bars-businesses-opened-2025",
+      "source_domain": "www.axios.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {},
+      "discovered_by": [
+        "axios_openings"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "12 best new restaurants of 2025 in Charlotte",
+      "status_candidate": "needs_review",
+      "date_hint": "2025",
+      "description": "2025 was the year of comebacks and craftsmanship for Charlotte's culinary scene. Our roundup of the year's best restaurants reflects that.",
+      "source_url": "https://www.axios.com/local/charlotte/2025/12/19/best-new-restaurants-charlotte-2025",
+      "source_domain": "www.axios.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {},
+      "discovered_by": [
+        "axios_openings"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "New in Charlotte",
+      "status_candidate": "recently_opened_candidate",
+      "date_hint": "2026",
+      "description": "School may be back in session, but summer isn’t over yet! Use these remaining longest days of the year to explore these newly opened businesses.",
+      "source_url": "https://www.charlottesgotalot.com/blog/things-to-do/just-opened-in-charlotte-august-2026",
+      "source_domain": "www.charlottesgotalot.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "New in Charlotte | New Restaurants in Charlotte | August 2026",
+        "page_description": "School may be back in session, but summer isn’t over yet! Use these remaining longest days of the year to explore these newly opened businesses.",
+        "meta_description": "School may be back in session, but summer isn’t over yet! Use these remaining longest days of the year to explore these newly opened businesses."
+      },
+      "discovered_by": [
+        "charlottes_got_a_lot"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "New in Charlotte",
+      "status_candidate": "recently_opened_candidate",
+      "date_hint": "2026",
+      "description": "Happy summer, Charlotte! Stay cool and be sure to check out some of these newly opened businesses.",
+      "source_url": "https://www.charlottesgotalot.com/blog/things-to-do/just-opened-in-charlotte-june-2026",
+      "source_domain": "www.charlottesgotalot.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "New in Charlotte | Just Opened in Charlotte NC",
+        "page_description": "Happy summer, Charlotte! Stay cool and be sure to check out some of these newly opened businesses.",
+        "meta_description": "Happy summer, Charlotte! Stay cool and be sure to check out some of these newly opened businesses."
+      },
+      "discovered_by": [
+        "charlottes_got_a_lot"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "New in Charlotte",
+      "status_candidate": "recently_opened_candidate",
+      "date_hint": "2026",
+      "description": "Charlotte is pushing through a few more weeks of cold weather, but spring is near! Get out there and check out these newly opened businesses.",
+      "source_url": "https://www.charlottesgotalot.com/blog/things-to-do/just-opened-in-charlotte-february-2026",
+      "source_domain": "www.charlottesgotalot.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "New in Charlotte | New Restaurants in Charlotte | February 2026",
+        "page_description": "Charlotte is pushing through a few more weeks of cold weather, but spring is near! Get out there and check out these newly opened businesses.",
+        "meta_description": "Charlotte is pushing through a few more weeks of cold weather, but spring is near! Get out there and check out these newly opened businesses."
+      },
+      "discovered_by": [
+        "charlottes_got_a_lot"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Just Opened in Charlotte December",
+      "status_candidate": "recently_opened_candidate",
+      "date_hint": null,
+      "description": "Happy holiday season! From breakfast spots to new concepts filling old spaces, December has been an exciting month of Charlotte openings.",
+      "source_url": "https://www.charlottesgotalot.com/blog/things-to-do/just-opened-in-charlotte-december-2025",
+      "source_domain": "www.charlottesgotalot.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "New in Charlotte | Just Opened in Charlotte December",
+        "page_description": "Happy holiday season! From breakfast spots to new concepts filling old spaces, December has been an exciting month of Charlotte openings.",
+        "meta_description": "Happy holiday season! From breakfast spots to new concepts filling old spaces, December has been an exciting month of Charlotte openings."
+      },
+      "discovered_by": [
+        "charlottes_got_a_lot"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "New in Charlotte",
+      "status_candidate": "recently_opened_candidate",
+      "date_hint": "2026",
+      "description": "Happy spring, Charlotte! Fight through the pollen and step out on the town to enjoy these newly opened businesses.",
+      "source_url": "https://www.charlottesgotalot.com/blog/things-to-do/just-opened-in-charlotte-march",
+      "source_domain": "www.charlottesgotalot.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "New in Charlotte | Just Opened | New Restaurants in Charlotte",
+        "page_description": "Happy spring, Charlotte! Fight through the pollen and step out on the town to enjoy these newly opened businesses.",
+        "meta_description": "Happy spring, Charlotte! Fight through the pollen and step out on the town to enjoy these newly opened businesses."
+      },
+      "discovered_by": [
+        "charlottes_got_a_lot"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Just Opened in Charlotte – April 2026",
+      "status_candidate": "recently_opened_candidate",
+      "date_hint": "2026",
+      "description": "Spring has sprung and the new business openings are absolutely flowing! Get out there and enjoy one this month.",
+      "source_url": "https://www.charlottesgotalot.com/blog/things-to-do/just-opened-in-charlotte-april-2026",
+      "source_domain": "www.charlottesgotalot.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "Just Opened in Charlotte – April 2026",
+        "page_description": "Spring has sprung and the new business openings are absolutely flowing! Get out there and enjoy one this month.",
+        "meta_description": "Spring has sprung and the new business openings are absolutely flowing! Get out there and enjoy one this month."
+      },
+      "discovered_by": [
+        "charlottes_got_a_lot"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Just Opened in Charlotte",
+      "status_candidate": "recently_opened_candidate",
+      "date_hint": null,
+      "description": "It’s been an exciting month of restaurant expansions and new openings! Keep reading for ideas on where to explore next.",
+      "source_url": "https://www.charlottesgotalot.com/blog/things-to-do/just-opened-in-charlotte-june-2025",
+      "source_domain": "www.charlottesgotalot.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "Just Opened in Charlotte | New Restaurants in Charlotte | New in Charlotte NC",
+        "page_description": "It’s been an exciting month of restaurant expansions and new openings! Keep reading for ideas on where to explore next.",
+        "meta_description": "It’s been an exciting month of restaurant expansions and new openings! Keep reading for ideas on where to explore next."
+      },
+      "discovered_by": [
+        "charlottes_got_a_lot"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "New in Charlotte",
+      "status_candidate": "recently_opened_candidate",
+      "date_hint": "2026",
+      "description": "Charlotte is ushering in the fall season, finally! Celebrate autumn with a visit to these newly opened businesses in the Queen City and beyond.",
+      "source_url": "https://www.charlottesgotalot.com/blog/things-to-do/just-opened-in-charlotte-september-2026",
+      "source_domain": "www.charlottesgotalot.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "New in Charlotte | New Restaurants in Charlotte",
+        "page_description": "Charlotte is ushering in the fall season, finally! Celebrate autumn with a visit to these newly opened businesses in the Queen City and beyond.",
+        "meta_description": "Charlotte is ushering in the fall season, finally! Celebrate autumn with a visit to these newly opened businesses in the Queen City and beyond."
+      },
+      "discovered_by": [
+        "charlottes_got_a_lot"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "EggBred Sets Early 2027 Opening for East Charlotte Breakfast Restaurant",
+      "status_candidate": "needs_review",
+      "date_hint": "Early 2027",
+      "description": "California-born breakfast brand will serve made-to-order sandwiches, loaded burritos and waffles at Eastway Crossing",
+      "source_url": "https://whatnow.com/charlotte/restaurants/eggbred-sets-early-2027-opening-for-east-charlotte-breakfast-restaurant",
+      "source_domain": "whatnow.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "EggBred Sets Early 2027 Opening for East Charlotte Breakfast Restaurant",
+        "page_description": "California-born breakfast brand will serve made-to-order sandwiches, loaded burritos and waffles at Eastway Crossing",
+        "meta_description": "California-born breakfast brand will serve made-to-order sandwiches, loaded burritos and waffles at Eastway Crossing",
+        "published_at": "2026-11-12T08:11:43-05:00"
+      },
+      "discovered_by": [
+        "whatnow_openings"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Local Hospitality Group To Operate Lobby Bar",
+      "status_candidate": "coming_soon_candidate",
+      "date_hint": "late 2026",
+      "description": "The Beckworth is receiving multiple food and beverage concepts.",
+      "source_url": "https://whatnow.com/charlotte/restaurants/local-hospitality-group-to-operate-lobby-bar",
+      "source_domain": "whatnow.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "Local Hospitality Group To Operate Lobby Bar | What Now Charlotte",
+        "page_description": "The Beckworth is receiving multiple food and beverage concepts.",
+        "meta_description": "The Beckworth is receiving multiple food and beverage concepts.",
+        "published_at": "2025-10-24T12:31:09-04:00"
+      },
+      "discovered_by": [
+        "whatnow_openings"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Postino Wine Cafe Lines Up Plaza Midwood Location",
+      "status_candidate": "needs_review",
+      "date_hint": "2025",
+      "description": "Postino has two locations in North Carolina.",
+      "source_url": "https://whatnow.com/charlotte/restaurants/postino-wine-cafe-lines-up-plaza-midwood-location",
+      "source_domain": "whatnow.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "Postino Wine Cafe Lines Up Plaza Midwood Location | What Now Charlotte",
+        "page_description": "Postino has two locations in North Carolina.",
+        "meta_description": "Postino has two locations in North Carolina.",
+        "published_at": "2025-08-01T12:24:00-04:00"
+      },
+      "discovered_by": [
+        "whatnow_openings"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "South Block to Open Milestone Concept in Ballantyne on January 17",
+      "status_candidate": "needs_review",
+      "date_hint": "January 17",
+      "description": "South Block, the better-for-you brand known for acai bowls, smoothies, and cold-pressed juice, is officially opening its first concept outside of the DMV at ...",
+      "source_url": "https://whatnow.com/charlotte/restaurants/south-block-to-open-milestone-concept-in-ballantyne-on-january-17",
+      "source_domain": "whatnow.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "South Block to Open Milestone Concept in Ballantyne on January 17 | What Now Charlotte",
+        "page_description": "South Block, the better-for-you brand known for acai bowls, smoothies, and cold-pressed juice, is officially opening its first concept outside of the DMV at ...",
+        "meta_description": "South Block, the better-for-you brand known for acai bowls, smoothies, and cold-pressed juice, is officially opening its first concept outside of the DMV at ...",
+        "published_at": "2026-01-12T06:13:43-05:00"
+      },
+      "discovered_by": [
+        "whatnow_openings"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "New and coming-soon restaurants in Charlotte",
+      "status_candidate": "needs_review",
+      "date_hint": "late 2026",
+      "description": "The Queen City's food scene is growing, and we've got an extensive list of new spots worth sampling.",
+      "source_url": "https://6amcity.com/nc/charlotte/food-and-drink/restaurant-roundup-charlotte-new-and-coming-soon-restaurants-2026",
+      "source_domain": "6amcity.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "New and coming-soon restaurants in Charlotte",
+        "page_description": "The Queen City's food scene is growing, and we've got an extensive list of new spots worth sampling.",
+        "meta_description": "The Queen City's food scene is growing, and we've got an extensive list of new spots worth sampling.",
+        "published_at": "2026-11-05T20:13:57.558888+00:00"
+      },
+      "discovered_by": [
+        "clt_today_openings"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "COMING SOON! New places loading….! There's plenty of new spots coming to Charlotte ...",
+      "status_candidate": "coming_soon_candidate",
+      "date_hint": "June 30, 2026",
+      "description": "1,025 likes, 52 comments - charlotteliving on June 30, 2026: \"COMING SOON!\n\nNew places loading….! There’s plenty of new spots coming to Charlotte from coffee shops to wine bars and steak houses to shopping. If you love being in the know and one of the first to check out new spots, here’s your coming soon guide. Which ones are you most excited for? \n\n❣️Follow @charlotteliving for more openings, sneak peaks and happenings in Charlotte \n\nTHE SCOOP👇🏼 \n🌮 La Vecina: taco stand coming to Plaza Midwood this summer @lavecinaclt \n🫒 Olivelli Deli: walk up Italian deli will open tomorrow in NoDa. Serving up sandwiches and soft serve @olivelli_deli\n☕️ Roots Cafe: opening their second location in Madison Park @rootscafe_madisonpark \n🍷 CRÚ Wine Bar & Bistro: wine bar and bistro will open in Linea South End @cruwinebarandbistro \n🍝 Lady Funari: Italian inspired pasta bar and cafe coming to South End on the Rail Trail from the team behind VINYL and Mi Cariño @ladyfunari \n🍷 Postino: wine bar opening thei",
+      "source_url": "https://www.instagram.com/p/DaN4hgOEYi7",
+      "source_domain": "www.instagram.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "Charlotte Living | Charlotte, NC on Instagram: \"COMING SOON!\n\nNew places loading….! There’s plenty of new spots coming to Charlotte from coffee shops to wine bars and steak houses to shopping. If you love being in the know and one of the first to check out new spots, here’s your coming soon guide. Which ones are you most excited for? \n\n❣️Follow @charlotteliving for more openings, sneak peaks and happenings in Charlotte \n\nTHE SCOOP👇🏼 \n🌮 La Vecina: taco stand coming to Plaza Midwood this summer @lavecinaclt \n🫒 Olivelli Deli: walk up Italian deli will open tomorrow in NoDa. Serving up sandwiches and soft serve @olivelli_deli\n☕️ Roots Cafe: opening their second location in Madison Park @rootscafe_madisonpark \n🍷 CRÚ Wine Bar & Bistro: wine bar and bistro will open in Linea South End @cruwinebarandbistro \n🍝 Lady Funari: Italian inspired pasta bar and cafe coming to South End on the Rail Trail from the team behind VINYL and Mi Cariño @ladyfunari \n🍷 Postino: wine bar opening their second Charl",
+        "page_description": "1,025 likes, 52 comments - charlotteliving on June 30, 2026: \"COMING SOON!\n\nNew places loading….! There’s plenty of new spots coming to Charlotte from coffee shops to wine bars and steak houses to shopping. If you love being in the know and one of the first to check out new spots, here’s your coming soon guide. Which ones are you most excited for? \n\n❣️Follow @charlotteliving for more openings, sneak peaks and happenings in Charlotte \n\nTHE SCOOP👇🏼 \n🌮 La Vecina: taco stand coming to Plaza Midwood this summer @lavecinaclt \n🫒 Olivelli Deli: walk up Italian deli will open tomorrow in NoDa. Serving up sandwiches and soft serve @olivelli_deli\n☕️ Roots Cafe: opening their second location in Madison Park @rootscafe_madisonpark \n🍷 CRÚ Wine Bar & Bistro: wine bar and bistro will open in Linea South End @cruwinebarandbistro \n🍝 Lady Funari: Italian inspired pasta bar and cafe coming to South End on the Rail Trail from the team behind VINYL and Mi Cariño @ladyfunari \n🍷 Postino: wine bar opening thei",
+        "meta_description": "1,025 likes, 52 comments - charlotteliving on June 30, 2026: \"COMING SOON!\n\nNew places loading….! There’s plenty of new spots coming to Charlotte from coffee shops to wine bars and steak houses to shopping. If you love being in the know and one of the first to check out new spots, here’s your coming soon guide. Which ones are you most excited for? \n\n❣️Follow @charlotteliving for more openings, sneak peaks and happenings in Charlotte \n\nTHE SCOOP👇🏼 \n🌮 La Vecina: taco stand coming to Plaza Midwood this summer @lavecinaclt \n🫒 Olivelli Deli: walk up Italian deli will open tomorrow in NoDa. Serving up sandwiches and soft serve @olivelli_deli\n☕️ Roots Cafe: opening their second location in Madison Park @rootscafe_madisonpark \n🍷 CRÚ Wine Bar & Bistro: wine bar and bistro will open in Linea South End @cruwinebarandbistro \n🍝 Lady Funari: Italian inspired pasta bar and cafe coming to South End on the Rail Trail from the team behind VINYL and Mi Cariño @ladyfunari \n🍷 Postino: wine bar opening thei"
+      },
+      "discovered_by": [
+        "clt_today_openings"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Award-Winning Cafe To Open Second Charlotte Restaurant",
+      "status_candidate": "needs_review",
+      "date_hint": "2026",
+      "description": "Childress Klein in the news: Award-Winning Cafe To Open Second Charlotte Restaurant (Press Release).",
+      "source_url": "https://www.childressklein.com/award-winning-cafe-open-second-charlotte-restaurant",
+      "source_domain": "www.childressklein.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "Award-Winning Cafe To Open Second Charlotte Restaurant",
+        "page_description": "Childress Klein in the news: Award-Winning Cafe To Open Second Charlotte Restaurant (Press Release).",
+        "meta_description": "Childress Klein in the news: Award-Winning Cafe To Open Second Charlotte Restaurant (Press Release)."
+      },
+      "discovered_by": [
+        "clt_today_openings"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Just Opened in Charlotte – January 2026",
+      "status_candidate": "recently_opened_candidate",
+      "date_hint": "2026",
+      "description": "Happy New Year, Charlotte! Stepping out to enjoy that brisk winter air? Consider stopping by one of these newly opened businesses.",
+      "source_url": "https://www.charlottesgotalot.com/blog/eat-drink/just-opened-in-charlotte-january-2026",
+      "source_domain": "www.charlottesgotalot.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "Just Opened in Charlotte – January 2026",
+        "page_description": "Happy New Year, Charlotte! Stepping out to enjoy that brisk winter air? Consider stopping by one of these newly opened businesses.",
+        "meta_description": "Happy New Year, Charlotte! Stepping out to enjoy that brisk winter air? Consider stopping by one of these newly opened businesses."
+      },
+      "discovered_by": [
+        "clt_today_openings"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Whether it's a dive into Charlotte's culinary scene or the insight on when the next coffee ...",
+      "status_candidate": "recently_opened_candidate",
+      "date_hint": "October 14, 2026",
+      "description": "Whether it’s a dive into Charlotte’s culinary scene or the insight on when the next coffee shop is opening, CLTtoday keeps you updated with what’s trending in Charlotte, NC. \n\nOur amazing Newsletter...",
+      "source_url": "https://www.facebook.com/6AMcity/posts/whether-its-a-dive-into-charlottes-culinary-scene-or-the-insight-on-when-the-nex/1586657602778451",
+      "source_domain": "www.facebook.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "6AM City",
+        "page_description": "Whether it’s a dive into Charlotte’s culinary scene or the insight on when the next coffee shop is opening, CLTtoday keeps you updated with what’s trending in Charlotte, NC. \n\nOur amazing Newsletter...",
+        "meta_description": "Whether it’s a dive into Charlotte’s culinary scene or the insight on when the next coffee shop is opening, CLTtoday keeps you updated with what’s..."
+      },
+      "discovered_by": [
+        "clt_today_openings"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "These 5 restaurants announced Charlotte openings this week. Catch up quick",
+      "status_candidate": "coming_soon_candidate",
+      "date_hint": null,
+      "description": "These 5 restaurants announced Charlotte openings this week. Catch up quick",
+      "source_url": "https://www.facebook.com/thecharlotteobserver/posts/these-5-restaurants-announced-charlotte-openings-this-week-catch-up-quick/1455064359992862",
+      "source_domain": "www.facebook.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "The Charlotte Observer",
+        "page_description": "These 5 restaurants announced Charlotte openings this week. Catch up quick",
+        "meta_description": "These 5 restaurants announced Charlotte openings this week. Catch up quick"
+      },
+      "discovered_by": [
+        "coming_soon_project"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Best new restaurants around Charlotte? Tell us your favorite addition from 2025",
+      "status_candidate": "recently_opened_candidate",
+      "date_hint": "2025",
+      "description": "You've probably lost count of all the new restaurants that have opened in Charlotte this year — more than 150 to be exact.",
+      "source_url": "https://www.charlotteobserver.com/charlottefive/readers-choice/article312901775.html",
+      "source_domain": "www.charlotteobserver.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {},
+      "discovered_by": [
+        "coming_soon_project"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "The 36 Most Anticipated New Restaurants and Bars in Charlotte",
+      "status_candidate": "needs_review",
+      "date_hint": null,
+      "description": "There are some big deal openings coming to Charlotte this year",
+      "source_url": "https://petersonloso.com/blog/the-36-most-anticipated-new-restaurants-and-bars-in-charlotte",
+      "source_domain": "petersonloso.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "The 36 Most Anticipated New Restaurants and Bars in Charlotte",
+        "page_description": "There are some big deal openings coming to Charlotte this year",
+        "meta_description": "There are some big deal openings coming to Charlotte this year"
+      },
+      "discovered_by": [
+        "coming_soon_project"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "# Just Opened in Charlotte – April 2025 From a bakery to markets to a dim sum restaurant, these newl",
+      "status_candidate": "recently_opened_candidate",
+      "date_hint": "2025",
+      "description": "# Just Opened in Charlotte – April 2025\n\nFrom a bakery to markets to a dim sum restaurant, these newly opened businesses are worth a visit. Pamela Marie Fender",
+      "source_url": "https://www.facebook.com/groups/810631562466008/posts/2779770545552090",
+      "source_domain": "www.facebook.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "Whats Up Southend Charlotte | # Just Opened in Charlotte – April 2025 | Facebook",
+        "page_description": "# Just Opened in Charlotte – April 2025\n\nFrom a bakery to markets to a dim sum restaurant, these newly opened businesses are worth a visit. Pamela Marie Fender",
+        "meta_description": "# Just Opened in Charlotte – April 2025\n\nFrom a bakery to markets to a dim sum restaurant, these newly opened businesses are worth a visit. Pamela Marie..."
+      },
+      "discovered_by": [
+        "coming_soon_project"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "New Restaurants in Charlotte, NC",
+      "status_candidate": "recently_opened_candidate",
+      "date_hint": "2026",
+      "description": "This month has brought exciting growth and expansion across many existing culinary groups. Get the scoop below!",
+      "source_url": "https://uat-cms.charlottesgotalot.com/blog/things-to-do/just-opened-in-charlotte-may-2026",
+      "source_domain": "uat-cms.charlottesgotalot.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "New in Charlotte | New Restaurants in Charlotte, NC",
+        "page_description": "This month has brought exciting growth and expansion across many existing culinary groups. Get the scoop below!",
+        "meta_description": "This month has brought exciting growth and expansion across many existing culinary groups. Get the scoop below!"
+      },
+      "discovered_by": [
+        "coming_soon_project"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    },
+    {
+      "name": "Ready to eat: These are the Charlotte restaurants opening or on the way in 2026",
+      "status_candidate": "coming_soon_candidate",
+      "date_hint": "2026",
+      "description": "Ready to eat: These are the Charlotte restaurants opening or on the way in 2026",
+      "source_url": "https://www.facebook.com/therockhillherald/posts/ready-to-eat-these-are-the-charlotte-restaurants-opening-or-on-the-way-in-2026/1450503763752719",
+      "source_domain": "www.facebook.com",
+      "location": "Charlotte area - verify address",
+      "category": null,
+      "page_metadata": {
+        "page_title": "Rock Hill Herald",
+        "page_description": "Ready to eat: These are the Charlotte restaurants opening or on the way in 2026",
+        "meta_description": "Ready to eat: These are the Charlotte restaurants opening or on the way in 2026"
+      },
+      "discovered_by": [
+        "coming_soon_project"
+      ],
+      "verified": false,
+      "review_notes": "Verify business name, location, opening status, and date before importing."
+    }
+  ]
+}
